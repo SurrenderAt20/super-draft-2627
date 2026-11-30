@@ -1,0 +1,1590 @@
+{
+ "gw": 12,
+ "final": false,
+ "final_at": "2026-12-02T16:30:00+00:00",
+ "updated": "2026-11-30T14:30+00:00",
+ "matches": [
+  {
+   "event": 12,
+   "a": 265639,
+   "b": 1850,
+   "pa": 32,
+   "pb": 69,
+   "finished": true,
+   "started": true
+  },
+  {
+   "event": 12,
+   "a": 274299,
+   "b": 263989,
+   "pa": 36,
+   "pb": 38,
+   "finished": true,
+   "started": true
+  },
+  {
+   "event": 12,
+   "a": 294024,
+   "b": 243916,
+   "pa": 27,
+   "pb": 34,
+   "finished": true,
+   "started": true
+  },
+  {
+   "event": 12,
+   "a": 33708,
+   "b": 239612,
+   "pa": 38,
+   "pb": 36,
+   "finished": true,
+   "started": true
+  },
+  {
+   "event": 12,
+   "a": 50414,
+   "b": 205703,
+   "pa": 47,
+   "pb": 71,
+   "finished": true,
+   "started": true
+  }
+ ],
+ "teams": {
+  "1850": {
+   "score": 69,
+   "calc": 69,
+   "bench_pts": 6,
+   "waiver_pts": 32,
+   "xi": [
+    {
+     "id": 502,
+     "name": "Robertson",
+     "pos": "DEF",
+     "club": "TOT",
+     "pts": 11,
+     "acq": "waiver"
+    },
+    {
+     "id": 68,
+     "name": "Tavernier",
+     "pos": "MID",
+     "club": "BOU",
+     "pts": 10,
+     "acq": "draft"
+    },
+    {
+     "id": 368,
+     "name": "Szoboszlai",
+     "pos": "MID",
+     "club": "LIV",
+     "pts": 10,
+     "acq": "draft"
+    },
+    {
+     "id": 411,
+     "name": "Haaland",
+     "pos": "FWD",
+     "club": "MCI",
+     "pts": 9,
+     "acq": "draft"
+    },
+    {
+     "id": 334,
+     "name": "Muharemović",
+     "pos": "DEF",
+     "club": "LEE",
+     "pts": 8,
+     "acq": "waiver"
+    },
+    {
+     "id": 52,
+     "name": "Alysson",
+     "pos": "MID",
+     "club": "AVL",
+     "pts": 7,
+     "acq": "waiver"
+    },
+    {
+     "id": 346,
+     "name": "Calvert-Lewin",
+     "pos": "FWD",
+     "club": "LEE",
+     "pts": 7,
+     "acq": "draft"
+    },
+    {
+     "id": 37,
+     "name": "Lindelöf",
+     "pos": "DEF",
+     "club": "AVL",
+     "pts": 3,
+     "acq": "free"
+    },
+    {
+     "id": 127,
+     "name": "Gomez",
+     "pos": "MID",
+     "club": "BHA",
+     "pts": 2,
+     "acq": "waiver"
+    },
+    {
+     "id": 384,
+     "name": "Donnarumma",
+     "pos": "GKP",
+     "club": "MCI",
+     "pts": 1,
+     "acq": "draft"
+    },
+    {
+     "id": 173,
+     "name": "Thomas",
+     "pos": "DEF",
+     "club": "COV",
+     "pts": 1,
+     "acq": "waiver"
+    }
+   ],
+   "bench": [
+    {
+     "id": 391,
+     "name": "Gvardiol",
+     "pos": "DEF",
+     "club": "MCI",
+     "pts": 4,
+     "acq": "draft"
+    },
+    {
+     "id": 239,
+     "name": "Garner",
+     "pos": "MID",
+     "club": "EVE",
+     "pts": 2,
+     "acq": "draft"
+    },
+    {
+     "id": 2,
+     "name": "Arrizabalaga",
+     "pos": "GKP",
+     "club": "ARS",
+     "pts": 0,
+     "acq": "waiver"
+    },
+    {
+     "id": 380,
+     "name": "Ekitiké",
+     "pos": "FWD",
+     "club": "LIV",
+     "pts": 0,
+     "acq": "waiver"
+    }
+   ]
+  },
+  "33708": {
+   "score": 38,
+   "calc": 38,
+   "bench_pts": 1,
+   "waiver_pts": 20,
+   "xi": [
+    {
+     "id": 449,
+     "name": "Hall",
+     "pos": "DEF",
+     "club": "NEW",
+     "pts": 10,
+     "acq": "waiver"
+    },
+    {
+     "id": 236,
+     "name": "Dewsbury-Hall",
+     "pos": "MID",
+     "club": "EVE",
+     "pts": 6,
+     "acq": "draft"
+    },
+    {
+     "id": 356,
+     "name": "Virgil",
+     "pos": "DEF",
+     "club": "LIV",
+     "pts": 4,
+     "acq": "draft"
+    },
+    {
+     "id": 69,
+     "name": "Scott",
+     "pos": "MID",
+     "club": "BOU",
+     "pts": 4,
+     "acq": "draft"
+    },
+    {
+     "id": 201,
+     "name": "Muñoz",
+     "pos": "DEF",
+     "club": "NFO",
+     "pts": 4,
+     "acq": "draft"
+    },
+    {
+     "id": 86,
+     "name": "Lewis-Potter",
+     "pos": "MID",
+     "club": "BRE",
+     "pts": 3,
+     "acq": "free"
+    },
+    {
+     "id": 110,
+     "name": "Rushworth",
+     "pos": "GKP",
+     "club": "COV",
+     "pts": 2,
+     "acq": "waiver"
+    },
+    {
+     "id": 113,
+     "name": "F.Kadıoğlu",
+     "pos": "DEF",
+     "club": "BHA",
+     "pts": 2,
+     "acq": "free"
+    },
+    {
+     "id": 372,
+     "name": "Mac Allister",
+     "pos": "MID",
+     "club": "LIV",
+     "pts": 2,
+     "acq": "waiver"
+    },
+    {
+     "id": 194,
+     "name": "Thomas-Asante",
+     "pos": "FWD",
+     "club": "COV",
+     "pts": 1,
+     "acq": "free"
+    },
+    {
+     "id": 390,
+     "name": "Rúben",
+     "pos": "DEF",
+     "club": "MCI",
+     "pts": 0,
+     "acq": "draft"
+    }
+   ],
+   "bench": [
+    {
+     "id": 198,
+     "name": "Henderson",
+     "pos": "GKP",
+     "club": "CRY",
+     "pts": 1,
+     "acq": "draft"
+    },
+    {
+     "id": 552,
+     "name": "Brobbey",
+     "pos": "FWD",
+     "club": "SUN",
+     "pts": 0,
+     "acq": "draft"
+    },
+    {
+     "id": 12,
+     "name": "Saka",
+     "pos": "MID",
+     "club": "ARS",
+     "pts": 0,
+     "acq": "draft"
+    },
+    {
+     "id": 223,
+     "name": "Mateta",
+     "pos": "FWD",
+     "club": "CRY",
+     "pts": 0,
+     "acq": "waiver"
+    }
+   ]
+  },
+  "50414": {
+   "score": 47,
+   "calc": 47,
+   "bench_pts": 2,
+   "waiver_pts": 38,
+   "xi": [
+    {
+     "id": 331,
+     "name": "Gudmundsson",
+     "pos": "DEF",
+     "club": "LEE",
+     "pts": 11,
+     "acq": "waiver"
+    },
+    {
+     "id": 156,
+     "name": "Neto",
+     "pos": "MID",
+     "club": "CHE",
+     "pts": 9,
+     "acq": "waiver"
+    },
+    {
+     "id": 385,
+     "name": "Trafford",
+     "pos": "GKP",
+     "club": "LEE",
+     "pts": 7,
+     "acq": "draft"
+    },
+    {
+     "id": 491,
+     "name": "Igor Jesus",
+     "pos": "FWD",
+     "club": "NFO",
+     "pts": 6,
+     "acq": "waiver"
+    },
+    {
+     "id": 362,
+     "name": "Jacquet",
+     "pos": "DEF",
+     "club": "LIV",
+     "pts": 4,
+     "acq": "free"
+    },
+    {
+     "id": 70,
+     "name": "Kluivert",
+     "pos": "MID",
+     "club": "BOU",
+     "pts": 3,
+     "acq": "waiver"
+    },
+    {
+     "id": 388,
+     "name": "Guéhi",
+     "pos": "DEF",
+     "club": "MCI",
+     "pts": 2,
+     "acq": "draft"
+    },
+    {
+     "id": 432,
+     "name": "Mainoo",
+     "pos": "MID",
+     "club": "MUN",
+     "pts": 2,
+     "acq": "free"
+    },
+    {
+     "id": 628,
+     "name": "Barcola",
+     "pos": "MID",
+     "club": "LIV",
+     "pts": 2,
+     "acq": "waiver"
+    },
+    {
+     "id": 646,
+     "name": "Flemming",
+     "pos": "FWD",
+     "club": "IPS",
+     "pts": 1,
+     "acq": "free"
+    },
+    {
+     "id": 114,
+     "name": "Boscagli",
+     "pos": "DEF",
+     "club": "BHA",
+     "pts": 0,
+     "acq": "waiver"
+    }
+   ],
+   "bench": [
+    {
+     "id": 226,
+     "name": "Pickford",
+     "pos": "GKP",
+     "club": "EVE",
+     "pts": 2,
+     "acq": "draft"
+    },
+    {
+     "id": 499,
+     "name": "Pedro Porro",
+     "pos": "DEF",
+     "club": "TOT",
+     "pts": 0,
+     "acq": "waiver"
+    },
+    {
+     "id": 13,
+     "name": "Rice",
+     "pos": "MID",
+     "club": "ARS",
+     "pts": 0,
+     "acq": "draft"
+    },
+    {
+     "id": 106,
+     "name": "Thiago",
+     "pos": "FWD",
+     "club": "BRE",
+     "pts": 0,
+     "acq": "draft"
+    }
+   ]
+  },
+  "205703": {
+   "score": 71,
+   "calc": 71,
+   "bench_pts": 12,
+   "waiver_pts": 26,
+   "xi": [
+    {
+     "id": 480,
+     "name": "Gibbs-White",
+     "pos": "MID",
+     "club": "NFO",
+     "pts": 13,
+     "acq": "draft"
+    },
+    {
+     "id": 108,
+     "name": "Wilson",
+     "pos": "FWD",
+     "club": "BRE",
+     "pts": 12,
+     "acq": "free"
+    },
+    {
+     "id": 599,
+     "name": "Elvedi",
+     "pos": "DEF",
+     "club": "LEE",
+     "pts": 8,
+     "acq": "waiver"
+    },
+    {
+     "id": 366,
+     "name": "Wirtz",
+     "pos": "MID",
+     "club": "LIV",
+     "pts": 7,
+     "acq": "draft"
+    },
+    {
+     "id": 112,
+     "name": "Van Hecke",
+     "pos": "DEF",
+     "club": "TOT",
+     "pts": 7,
+     "acq": "draft"
+    },
+    {
+     "id": 82,
+     "name": "Kelleher",
+     "pos": "GKP",
+     "club": "BRE",
+     "pts": 7,
+     "acq": "draft"
+    },
+    {
+     "id": 5,
+     "name": "J.Timber",
+     "pos": "DEF",
+     "club": "ARS",
+     "pts": 6,
+     "acq": "draft"
+    },
+    {
+     "id": 222,
+     "name": "Strand Larsen",
+     "pos": "FWD",
+     "club": "CRY",
+     "pts": 6,
+     "acq": "waiver"
+    },
+    {
+     "id": 526,
+     "name": "Solanke",
+     "pos": "FWD",
+     "club": "TOT",
+     "pts": 2,
+     "acq": "draft"
+    },
+    {
+     "id": 124,
+     "name": "Groß",
+     "pos": "MID",
+     "club": "BHA",
+     "pts": 2,
+     "acq": "draft"
+    },
+    {
+     "id": 554,
+     "name": "Tzolis",
+     "pos": "MID",
+     "club": "ARS",
+     "pts": 1,
+     "acq": "draft"
+    }
+   ],
+   "bench": [
+    {
+     "id": 566,
+     "name": "Horníček",
+     "pos": "GKP",
+     "club": "NEW",
+     "pts": 11,
+     "acq": "draft"
+    },
+    {
+     "id": 387,
+     "name": "O'Reilly",
+     "pos": "DEF",
+     "club": "MCI",
+     "pts": 1,
+     "acq": "draft"
+    },
+    {
+     "id": 78,
+     "name": "Kroupi.Jr",
+     "pos": "MID",
+     "club": "BOU",
+     "pts": 0,
+     "acq": "waiver"
+    },
+    {
+     "id": 6,
+     "name": "Saliba",
+     "pos": "DEF",
+     "club": "ARS",
+     "pts": 0,
+     "acq": "waiver"
+    }
+   ]
+  },
+  "239612": {
+   "score": 36,
+   "calc": 36,
+   "bench_pts": 0,
+   "waiver_pts": 23,
+   "xi": [
+    {
+     "id": 453,
+     "name": "Barnes",
+     "pos": "MID",
+     "club": "NEW",
+     "pts": 9,
+     "acq": "free"
+    },
+    {
+     "id": 271,
+     "name": "Muniz",
+     "pos": "FWD",
+     "club": "FUL",
+     "pts": 6,
+     "acq": "waiver"
+    },
+    {
+     "id": 94,
+     "name": "Schade",
+     "pos": "MID",
+     "club": "BRE",
+     "pts": 6,
+     "acq": "draft"
+    },
+    {
+     "id": 98,
+     "name": "Janelt",
+     "pos": "MID",
+     "club": "BRE",
+     "pts": 3,
+     "acq": "free"
+    },
+    {
+     "id": 472,
+     "name": "Murillo",
+     "pos": "DEF",
+     "club": "NFO",
+     "pts": 3,
+     "acq": "free"
+    },
+    {
+     "id": 350,
+     "name": "A.Becker",
+     "pos": "GKP",
+     "club": "LIV",
+     "pts": 3,
+     "acq": "draft"
+    },
+    {
+     "id": 115,
+     "name": "De Cuyper",
+     "pos": "DEF",
+     "club": "BHA",
+     "pts": 2,
+     "acq": "draft"
+    },
+    {
+     "id": 640,
+     "name": "Affengruber",
+     "pos": "DEF",
+     "club": "FUL",
+     "pts": 1,
+     "acq": "waiver"
+    },
+    {
+     "id": 525,
+     "name": "Fernandes",
+     "pos": "MID",
+     "club": "TOT",
+     "pts": 1,
+     "acq": "free"
+    },
+    {
+     "id": 398,
+     "name": "Foden",
+     "pos": "MID",
+     "club": "MCI",
+     "pts": 1,
+     "acq": "draft"
+    },
+    {
+     "id": 61,
+     "name": "Truffert",
+     "pos": "DEF",
+     "club": "BOU",
+     "pts": 1,
+     "acq": "draft"
+    }
+   ],
+   "bench": [
+    {
+     "id": 439,
+     "name": "Šeško",
+     "pos": "FWD",
+     "club": "MUN",
+     "pts": 0,
+     "acq": "draft"
+    },
+    {
+     "id": 165,
+     "name": "João Pedro",
+     "pos": "FWD",
+     "club": "CHE",
+     "pts": 0,
+     "acq": "draft"
+    },
+    {
+     "id": 229,
+     "name": "Tarkowski",
+     "pos": "DEF",
+     "club": "EVE",
+     "pts": 0,
+     "acq": "draft"
+    },
+    {
+     "id": 351,
+     "name": "Mamardashvili",
+     "pos": "GKP",
+     "club": "LIV",
+     "pts": 0,
+     "acq": "draft"
+    }
+   ]
+  },
+  "243916": {
+   "score": 34,
+   "calc": 34,
+   "bench_pts": 2,
+   "waiver_pts": 32,
+   "xi": [
+    {
+     "id": 515,
+     "name": "Maddison",
+     "pos": "MID",
+     "club": "TOT",
+     "pts": 16,
+     "acq": "free"
+    },
+    {
+     "id": 330,
+     "name": "Bogle",
+     "pos": "DEF",
+     "club": "LEE",
+     "pts": 5,
+     "acq": "waiver"
+    },
+    {
+     "id": 279,
+     "name": "Ajayi",
+     "pos": "DEF",
+     "club": "HUL",
+     "pts": 3,
+     "acq": "free"
+    },
+    {
+     "id": 129,
+     "name": "Ayari",
+     "pos": "MID",
+     "club": "BHA",
+     "pts": 2,
+     "acq": "free"
+    },
+    {
+     "id": 16,
+     "name": "Madueke",
+     "pos": "MID",
+     "club": "ARS",
+     "pts": 2,
+     "acq": "waiver"
+    },
+    {
+     "id": 440,
+     "name": "Zirkzee",
+     "pos": "FWD",
+     "club": "MUN",
+     "pts": 2,
+     "acq": "free"
+    },
+    {
+     "id": 4,
+     "name": "Gabriel",
+     "pos": "DEF",
+     "club": "ARS",
+     "pts": 1,
+     "acq": "draft"
+    },
+    {
+     "id": 25,
+     "name": "Gyökeres",
+     "pos": "FWD",
+     "club": "ARS",
+     "pts": 1,
+     "acq": "draft"
+    },
+    {
+     "id": 571,
+     "name": "Tzolakis",
+     "pos": "GKP",
+     "club": "HUL",
+     "pts": 1,
+     "acq": "waiver"
+    },
+    {
+     "id": 254,
+     "name": "Robinson",
+     "pos": "DEF",
+     "club": "FUL",
+     "pts": 1,
+     "acq": "free"
+    },
+    {
+     "id": 464,
+     "name": "Wissa",
+     "pos": "FWD",
+     "club": "NEW",
+     "pts": 0,
+     "acq": "draft"
+    }
+   ],
+   "bench": [
+    {
+     "id": 28,
+     "name": "Martinez",
+     "pos": "GKP",
+     "club": "CHE",
+     "pts": 2,
+     "acq": "draft"
+    },
+    {
+     "id": 116,
+     "name": "Dunk",
+     "pos": "DEF",
+     "club": "BHA",
+     "pts": 0,
+     "acq": "free"
+    },
+    {
+     "id": 367,
+     "name": "Gakpo",
+     "pos": "MID",
+     "club": "LIV",
+     "pts": 0,
+     "acq": "draft"
+    },
+    {
+     "id": 399,
+     "name": "Cherki",
+     "pos": "MID",
+     "club": "MCI",
+     "pts": 0,
+     "acq": "draft"
+    }
+   ]
+  },
+  "263989": {
+   "score": 38,
+   "calc": 38,
+   "bench_pts": 7,
+   "waiver_pts": 22,
+   "xi": [
+    {
+     "id": 53,
+     "name": "Manzambi",
+     "pos": "MID",
+     "club": "AVL",
+     "pts": 9,
+     "acq": "waiver"
+    },
+    {
+     "id": 88,
+     "name": "Kayode",
+     "pos": "DEF",
+     "club": "BRE",
+     "pts": 9,
+     "acq": "free"
+    },
+    {
+     "id": 26,
+     "name": "Havertz",
+     "pos": "FWD",
+     "club": "ARS",
+     "pts": 8,
+     "acq": "draft"
+    },
+    {
+     "id": 154,
+     "name": "Palmer",
+     "pos": "MID",
+     "club": "CHE",
+     "pts": 2,
+     "acq": "draft"
+    },
+    {
+     "id": 183,
+     "name": "Rudoni",
+     "pos": "MID",
+     "club": "COV",
+     "pts": 2,
+     "acq": "waiver"
+    },
+    {
+     "id": 249,
+     "name": "Barry",
+     "pos": "FWD",
+     "club": "EVE",
+     "pts": 2,
+     "acq": "draft"
+    },
+    {
+     "id": 250,
+     "name": "Leno",
+     "pos": "GKP",
+     "club": "FUL",
+     "pts": 2,
+     "acq": "draft"
+    },
+    {
+     "id": 580,
+     "name": "Araujo",
+     "pos": "DEF",
+     "club": "LIV",
+     "pts": 1,
+     "acq": "draft"
+    },
+    {
+     "id": 427,
+     "name": "Mbeumo",
+     "pos": "MID",
+     "club": "MUN",
+     "pts": 1,
+     "acq": "draft"
+    },
+    {
+     "id": 45,
+     "name": "McGinn",
+     "pos": "MID",
+     "club": "AVL",
+     "pts": 1,
+     "acq": "waiver"
+    },
+    {
+     "id": 149,
+     "name": "Colwill",
+     "pos": "DEF",
+     "club": "CHE",
+     "pts": 1,
+     "acq": "waiver"
+    }
+   ],
+   "bench": [
+    {
+     "id": 230,
+     "name": "Branthwaite",
+     "pos": "DEF",
+     "club": "EVE",
+     "pts": 4,
+     "acq": "draft"
+    },
+    {
+     "id": 1,
+     "name": "Raya",
+     "pos": "GKP",
+     "club": "ARS",
+     "pts": 2,
+     "acq": "draft"
+    },
+    {
+     "id": 569,
+     "name": "Gonzalo",
+     "pos": "FWD",
+     "club": "FUL",
+     "pts": 1,
+     "acq": "draft"
+    },
+    {
+     "id": 10,
+     "name": "White",
+     "pos": "DEF",
+     "club": "ARS",
+     "pts": 0,
+     "acq": "draft"
+    }
+   ]
+  },
+  "265639": {
+   "score": 32,
+   "calc": 32,
+   "bench_pts": 14,
+   "waiver_pts": 17,
+   "xi": [
+    {
+     "id": 79,
+     "name": "Evanilson",
+     "pos": "FWD",
+     "club": "BOU",
+     "pts": 7,
+     "acq": "draft"
+    },
+    {
+     "id": 332,
+     "name": "Justin",
+     "pos": "DEF",
+     "club": "LEE",
+     "pts": 6,
+     "acq": "free"
+    },
+    {
+     "id": 426,
+     "name": "B.Fernandes",
+     "pos": "MID",
+     "club": "MUN",
+     "pts": 4,
+     "acq": "draft"
+    },
+    {
+     "id": 358,
+     "name": "Kerkez",
+     "pos": "DEF",
+     "club": "LIV",
+     "pts": 3,
+     "acq": "waiver"
+    },
+    {
+     "id": 105,
+     "name": "Anthony",
+     "pos": "MID",
+     "club": "BRE",
+     "pts": 3,
+     "acq": "waiver"
+    },
+    {
+     "id": 166,
+     "name": "N.Jackson",
+     "pos": "FWD",
+     "club": "AVL",
+     "pts": 2,
+     "acq": "waiver"
+    },
+    {
+     "id": 40,
+     "name": "Rogers",
+     "pos": "MID",
+     "club": "CHE",
+     "pts": 2,
+     "acq": "draft"
+    },
+    {
+     "id": 57,
+     "name": "Petrović",
+     "pos": "GKP",
+     "club": "BOU",
+     "pts": 2,
+     "acq": "draft"
+    },
+    {
+     "id": 369,
+     "name": "Ngumoha",
+     "pos": "MID",
+     "club": "LIV",
+     "pts": 1,
+     "acq": "waiver"
+    },
+    {
+     "id": 533,
+     "name": "Mukiele",
+     "pos": "DEF",
+     "club": "SUN",
+     "pts": 1,
+     "acq": "waiver"
+    },
+    {
+     "id": 504,
+     "name": "Vuskovic",
+     "pos": "DEF",
+     "club": "BHA",
+     "pts": 1,
+     "acq": "waiver"
+    }
+   ],
+   "bench": [
+    {
+     "id": 87,
+     "name": "Ajer",
+     "pos": "DEF",
+     "club": "BRE",
+     "pts": 14,
+     "acq": "waiver"
+    },
+    {
+     "id": 649,
+     "name": "Fernandez-Pardo",
+     "pos": "FWD",
+     "club": "NEW",
+     "pts": 0,
+     "acq": "waiver"
+    },
+    {
+     "id": 211,
+     "name": "Yeremy",
+     "pos": "MID",
+     "club": "CRY",
+     "pts": 0,
+     "acq": "free"
+    },
+    {
+     "id": 412,
+     "name": "Lammens",
+     "pos": "GKP",
+     "club": "MUN",
+     "pts": 0,
+     "acq": "draft"
+    }
+   ]
+  },
+  "274299": {
+   "score": 36,
+   "calc": 36,
+   "bench_pts": 9,
+   "waiver_pts": 18,
+   "xi": [
+    {
+     "id": 295,
+     "name": "McBurnie",
+     "pos": "FWD",
+     "club": "HUL",
+     "pts": 12,
+     "acq": "draft"
+    },
+    {
+     "id": 170,
+     "name": "Emegha",
+     "pos": "FWD",
+     "club": "CHE",
+     "pts": 12,
+     "acq": "waiver"
+    },
+    {
+     "id": 503,
+     "name": "Van de Ven",
+     "pos": "DEF",
+     "club": "TOT",
+     "pts": 5,
+     "acq": "waiver"
+    },
+    {
+     "id": 109,
+     "name": "Verbruggen",
+     "pos": "GKP",
+     "club": "BHA",
+     "pts": 2,
+     "acq": "draft"
+    },
+    {
+     "id": 379,
+     "name": "Isak",
+     "pos": "FWD",
+     "club": "LIV",
+     "pts": 2,
+     "acq": "draft"
+    },
+    {
+     "id": 428,
+     "name": "Cunha",
+     "pos": "MID",
+     "club": "MUN",
+     "pts": 1,
+     "acq": "draft"
+    },
+    {
+     "id": 15,
+     "name": "Ødegaard",
+     "pos": "MID",
+     "club": "ARS",
+     "pts": 1,
+     "acq": "draft"
+    },
+    {
+     "id": 31,
+     "name": "Konsa",
+     "pos": "DEF",
+     "club": "ARS",
+     "pts": 1,
+     "acq": "waiver"
+    },
+    {
+     "id": 32,
+     "name": "Cash",
+     "pos": "DEF",
+     "club": "AVL",
+     "pts": 0,
+     "acq": "free"
+    },
+    {
+     "id": 417,
+     "name": "Dalot",
+     "pos": "DEF",
+     "club": "MUN",
+     "pts": 0,
+     "acq": "draft"
+    },
+    {
+     "id": 8,
+     "name": "Calafiori",
+     "pos": "DEF",
+     "club": "ARS",
+     "pts": 0,
+     "acq": "draft"
+    }
+   ],
+   "bench": [
+    {
+     "id": 496,
+     "name": "Kinsky",
+     "pos": "GKP",
+     "club": "TOT",
+     "pts": 6,
+     "acq": "draft"
+    },
+    {
+     "id": 400,
+     "name": "Doku",
+     "pos": "MID",
+     "club": "MCI",
+     "pts": 2,
+     "acq": "draft"
+    },
+    {
+     "id": 237,
+     "name": "Ndiaye",
+     "pos": "MID",
+     "club": "MCI",
+     "pts": 1,
+     "acq": "draft"
+    },
+    {
+     "id": 41,
+     "name": "Buendía",
+     "pos": "MID",
+     "club": "AVL",
+     "pts": 0,
+     "acq": "draft"
+    }
+   ]
+  },
+  "294024": {
+   "score": 27,
+   "calc": 27,
+   "bench_pts": 2,
+   "waiver_pts": 20,
+   "xi": [
+    {
+     "id": 167,
+     "name": "Delap",
+     "pos": "FWD",
+     "club": "NFO",
+     "pts": 4,
+     "acq": "waiver"
+    },
+    {
+     "id": 555,
+     "name": "Silva",
+     "pos": "DEF",
+     "club": "BOU",
+     "pts": 4,
+     "acq": "waiver"
+    },
+    {
+     "id": 60,
+     "name": "Hill",
+     "pos": "DEF",
+     "club": "BOU",
+     "pts": 4,
+     "acq": "waiver"
+    },
+    {
+     "id": 452,
+     "name": "Bruno G.",
+     "pos": "MID",
+     "club": "ARS",
+     "pts": 3,
+     "acq": "draft"
+    },
+    {
+     "id": 336,
+     "name": "Okafor",
+     "pos": "MID",
+     "club": "LEE",
+     "pts": 3,
+     "acq": "waiver"
+    },
+    {
+     "id": 64,
+     "name": "Smith",
+     "pos": "DEF",
+     "club": "BOU",
+     "pts": 2,
+     "acq": "waiver"
+    },
+    {
+     "id": 481,
+     "name": "Anderson",
+     "pos": "MID",
+     "club": "MCI",
+     "pts": 2,
+     "acq": "draft"
+    },
+    {
+     "id": 465,
+     "name": "Osula",
+     "pos": "FWD",
+     "club": "NEW",
+     "pts": 2,
+     "acq": "draft"
+    },
+    {
+     "id": 597,
+     "name": "Suzuki",
+     "pos": "GKP",
+     "club": "AVL",
+     "pts": 2,
+     "acq": "free"
+    },
+    {
+     "id": 542,
+     "name": "E.Le Fée",
+     "pos": "MID",
+     "club": "SUN",
+     "pts": 1,
+     "acq": "waiver"
+    },
+    {
+     "id": 138,
+     "name": "Kostoulas",
+     "pos": "FWD",
+     "club": "BHA",
+     "pts": 0,
+     "acq": "free"
+    }
+   ],
+   "bench": [
+    {
+     "id": 529,
+     "name": "Roefs",
+     "pos": "GKP",
+     "club": "SUN",
+     "pts": 1,
+     "acq": "draft"
+    },
+    {
+     "id": 389,
+     "name": "Matheus N.",
+     "pos": "DEF",
+     "club": "MCI",
+     "pts": 1,
+     "acq": "draft"
+    },
+    {
+     "id": 611,
+     "name": "Wan-Bissaka",
+     "pos": "DEF",
+     "club": "AVL",
+     "pts": 0,
+     "acq": "waiver"
+    },
+    {
+     "id": 397,
+     "name": "Semenyo",
+     "pos": "MID",
+     "club": "MCI",
+     "pts": 0,
+     "acq": "draft"
+    }
+   ]
+  }
+ },
+ "all_play": {
+  "265639": {
+   "w": 1,
+   "d": 0,
+   "l": 8,
+   "xpts": 0.333
+  },
+  "1850": {
+   "w": 8,
+   "d": 0,
+   "l": 1,
+   "xpts": 2.667
+  },
+  "274299": {
+   "w": 3,
+   "d": 1,
+   "l": 5,
+   "xpts": 1.111
+  },
+  "263989": {
+   "w": 5,
+   "d": 1,
+   "l": 3,
+   "xpts": 1.778
+  },
+  "294024": {
+   "w": 0,
+   "d": 0,
+   "l": 9,
+   "xpts": 0.0
+  },
+  "243916": {
+   "w": 2,
+   "d": 0,
+   "l": 7,
+   "xpts": 0.667
+  },
+  "33708": {
+   "w": 5,
+   "d": 1,
+   "l": 3,
+   "xpts": 1.778
+  },
+  "239612": {
+   "w": 3,
+   "d": 1,
+   "l": 5,
+   "xpts": 1.111
+  },
+  "50414": {
+   "w": 7,
+   "d": 0,
+   "l": 2,
+   "xpts": 2.333
+  },
+  "205703": {
+   "w": 9,
+   "d": 0,
+   "l": 0,
+   "xpts": 3.0
+  }
+ },
+ "table_after": [
+  {
+   "le": 263989,
+   "p": 12,
+   "w": 9,
+   "d": 0,
+   "l": 3,
+   "pf": 552,
+   "pa": 482,
+   "pts": 27,
+   "rank": 1
+  },
+  {
+   "le": 1850,
+   "p": 12,
+   "w": 8,
+   "d": 0,
+   "l": 4,
+   "pf": 587,
+   "pa": 492,
+   "pts": 24,
+   "rank": 2
+  },
+  {
+   "le": 274299,
+   "p": 12,
+   "w": 7,
+   "d": 0,
+   "l": 5,
+   "pf": 537,
+   "pa": 513,
+   "pts": 21,
+   "rank": 3
+  },
+  {
+   "le": 239612,
+   "p": 12,
+   "w": 6,
+   "d": 1,
+   "l": 5,
+   "pf": 526,
+   "pa": 536,
+   "pts": 19,
+   "rank": 4
+  },
+  {
+   "le": 265639,
+   "p": 12,
+   "w": 6,
+   "d": 1,
+   "l": 5,
+   "pf": 500,
+   "pa": 523,
+   "pts": 19,
+   "rank": 5
+  },
+  {
+   "le": 205703,
+   "p": 12,
+   "w": 6,
+   "d": 0,
+   "l": 6,
+   "pf": 535,
+   "pa": 506,
+   "pts": 18,
+   "rank": 6
+  },
+  {
+   "le": 33708,
+   "p": 12,
+   "w": 5,
+   "d": 0,
+   "l": 7,
+   "pf": 439,
+   "pa": 476,
+   "pts": 15,
+   "rank": 7
+  },
+  {
+   "le": 243916,
+   "p": 12,
+   "w": 5,
+   "d": 0,
+   "l": 7,
+   "pf": 421,
+   "pa": 444,
+   "pts": 15,
+   "rank": 8
+  },
+  {
+   "le": 294024,
+   "p": 12,
+   "w": 4,
+   "d": 0,
+   "l": 8,
+   "pf": 505,
+   "pa": 508,
+   "pts": 12,
+   "rank": 9
+  },
+  {
+   "le": 50414,
+   "p": 12,
+   "w": 3,
+   "d": 0,
+   "l": 9,
+   "pf": 453,
+   "pa": 575,
+   "pts": 9,
+   "rank": 10
+  }
+ ],
+ "awards": {
+  "top_score": {
+   "le": [
+    205703
+   ],
+   "value": 71
+  },
+  "low_score": {
+   "le": [
+    294024
+   ],
+   "value": 27
+  },
+  "biggest_win": {
+   "matches": [
+    {
+     "event": 12,
+     "a": 265639,
+     "b": 1850,
+     "pa": 32,
+     "pb": 69,
+     "finished": true,
+     "started": true
+    }
+   ],
+   "value": 37
+  },
+  "luckiest_win": {
+   "le": [
+    243916
+   ],
+   "value": 34
+  },
+  "unluckiest_loss": {
+   "le": [
+    50414
+   ],
+   "value": 47
+  },
+  "bench_shame": {
+   "le": [
+    265639
+   ],
+   "value": 14
+  },
+  "waiver_hero": {
+   "le": [
+    50414
+   ],
+   "value": 38
+  },
+  "best_player": {
+   "id": 515,
+   "name": "Maddison",
+   "pos": "MID",
+   "club": "TOT",
+   "pts": 16,
+   "acq": "free",
+   "le": 243916
+  }
+ }
+}
