@@ -240,7 +240,7 @@
   "winners": [
    205703
   ],
-  "final": false,
+  "final": true,
   "group_ranks": {
    "205703": 6,
    "243916": 7,
