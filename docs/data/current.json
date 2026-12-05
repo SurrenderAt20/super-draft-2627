@@ -1673,119 +1673,6 @@
     "now_doubtful": 0
    },
    {
-    "le": 265639,
-    "out": 8,
-    "injured": 7,
-    "suspended": 1,
-    "doubtful": 9,
-    "players": [
-     {
-      "id": 582,
-      "name": "Madjo",
-      "club": "AVL",
-      "out": 3,
-      "doubtful": 0,
-      "gws": [
-       1,
-       2,
-       3
-      ]
-     },
-     {
-      "id": 649,
-      "name": "Fernandez-Pardo",
-      "club": "NEW",
-      "out": 1,
-      "doubtful": 3,
-      "gws": [
-       13
-      ]
-     },
-     {
-      "id": 123,
-      "name": "Hinshelwood",
-      "club": "BHA",
-      "out": 1,
-      "doubtful": 0,
-      "gws": [
-       3
-      ]
-     },
-     {
-      "id": 514,
-      "name": "Tel",
-      "club": "TOT",
-      "out": 1,
-      "doubtful": 0,
-      "gws": [
-       10
-      ]
-     },
-     {
-      "id": 211,
-      "name": "Yeremy",
-      "club": "CRY",
-      "out": 1,
-      "doubtful": 0,
-      "gws": [
-       11
-      ]
-     },
-     {
-      "id": 429,
-      "name": "Rashford",
-      "club": "MUN",
-      "out": 1,
-      "doubtful": 0,
-      "gws": [
-       11
-      ]
-     },
-     {
-      "id": 471,
-      "name": "Milenković",
-      "club": "NFO",
-      "out": 0,
-      "doubtful": 2,
-      "gws": []
-     },
-     {
-      "id": 450,
-      "name": "Livramento",
-      "club": "NEW",
-      "out": 0,
-      "doubtful": 1,
-      "gws": []
-     },
-     {
-      "id": 469,
-      "name": "N.Williams",
-      "club": "NFO",
-      "out": 0,
-      "doubtful": 1,
-      "gws": []
-     },
-     {
-      "id": 426,
-      "name": "B.Fernandes",
-      "club": "MUN",
-      "out": 0,
-      "doubtful": 1,
-      "gws": []
-     },
-     {
-      "id": 504,
-      "name": "Vuskovic",
-      "club": "BHA",
-      "out": 0,
-      "doubtful": 1,
-      "gws": []
-     }
-    ],
-    "now_out": 0,
-    "now_doubtful": 0
-   },
-   {
     "le": 274299,
     "out": 8,
     "injured": 7,
@@ -1877,6 +1764,117 @@
      }
     ],
     "now_out": 1,
+    "now_doubtful": 0
+   },
+   {
+    "le": 265639,
+    "out": 7,
+    "injured": 6,
+    "suspended": 1,
+    "doubtful": 9,
+    "players": [
+     {
+      "id": 582,
+      "name": "Madjo",
+      "club": "AVL",
+      "out": 3,
+      "doubtful": 0,
+      "gws": [
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "id": 123,
+      "name": "Hinshelwood",
+      "club": "BHA",
+      "out": 1,
+      "doubtful": 0,
+      "gws": [
+       3
+      ]
+     },
+     {
+      "id": 514,
+      "name": "Tel",
+      "club": "TOT",
+      "out": 1,
+      "doubtful": 0,
+      "gws": [
+       10
+      ]
+     },
+     {
+      "id": 211,
+      "name": "Yeremy",
+      "club": "CRY",
+      "out": 1,
+      "doubtful": 0,
+      "gws": [
+       11
+      ]
+     },
+     {
+      "id": 429,
+      "name": "Rashford",
+      "club": "MUN",
+      "out": 1,
+      "doubtful": 0,
+      "gws": [
+       11
+      ]
+     },
+     {
+      "id": 649,
+      "name": "Fernandez-Pardo",
+      "club": "NEW",
+      "out": 0,
+      "doubtful": 4,
+      "gws": []
+     },
+     {
+      "id": 450,
+      "name": "Livramento",
+      "club": "NEW",
+      "out": 0,
+      "doubtful": 1,
+      "gws": []
+     },
+     {
+      "id": 471,
+      "name": "Milenković",
+      "club": "NFO",
+      "out": 0,
+      "doubtful": 1,
+      "gws": []
+     },
+     {
+      "id": 469,
+      "name": "N.Williams",
+      "club": "NFO",
+      "out": 0,
+      "doubtful": 1,
+      "gws": []
+     },
+     {
+      "id": 426,
+      "name": "B.Fernandes",
+      "club": "MUN",
+      "out": 0,
+      "doubtful": 1,
+      "gws": []
+     },
+     {
+      "id": 504,
+      "name": "Vuskovic",
+      "club": "BHA",
+      "out": 0,
+      "doubtful": 1,
+      "gws": []
+     }
+    ],
+    "now_out": 0,
     "now_doubtful": 0
    },
    {
@@ -5792,5 +5790,5 @@
    "low_score": 1
   }
  },
- "updated": "2026-12-04T19:55+00:00"
+ "updated": "2026-12-05T02:41+00:00"
 }
