@@ -1,8 +1,8 @@
 {
  "gw": 13,
- "final": false,
+ "final": true,
  "final_at": "2026-12-06T20:00:00+00:00",
- "updated": "2026-12-06T18:18+00:00",
+ "updated": "2026-12-07T00:41+00:00",
  "matches": [
   {
    "event": 13,
