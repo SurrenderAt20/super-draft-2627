@@ -12,18 +12,36 @@ let countdownTimer = null;
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const num = (n, d = 1) => Number(n).toLocaleString("da-DK", { minimumFractionDigits: d, maximumFractionDigits: d });
 const signed = (n, d = 1) => (n > 0 ? "+" : n < 0 ? "−" : "±") + num(Math.abs(n), d);
-const mgr = (le) => D.managers[le]?.manager ?? "?";
+// managers sharing a first name get their last initial ("Kasper S."); set once the data is loaded
+function labelManagers() {
+  const count = {};
+  Object.values(D.managers).forEach((m) => (count[m.manager] = (count[m.manager] || 0) + 1));
+  Object.values(D.managers).forEach((m) => {
+    m.label = count[m.manager] > 1 && m.short?.length > 1 ? `${m.manager} ${m.short.slice(-1)}.` : m.manager;
+  });
+}
+const mgr = (le) => D.managers[le]?.label ?? D.managers[le]?.manager ?? "?";
 const team = (le) => D.managers[le]?.team ?? "";
 const who = (le) => `<span class="who"><b>${esc(mgr(le))}</b><span>${esc(team(le))}</span></span>`;
-const names = (list) => list.map(mgr).map(esc).join(" og ");
+const LIST = new Intl.ListFormat("da", { type: "conjunction" });
+const names = (list) => LIST.format(list.map(mgr).map(esc));       // "Bo, Niklas og Lasse"
+const pl = (n, one, many) => `${n} ${n === 1 ? one : many}`;       // "1 sejr", "2 sejre"
+const plainText = (html) => { const t = document.createElement("template"); t.innerHTML = html; return t.content.textContent; };
 const RES = { W: "V", D: "U", L: "T" };
 const form = (seq) => `<span class="form">${seq.map((r) => `<i class="${r}" title="${{ W: "Vundet", D: "Uafgjort", L: "Tabt" }[r]}">${RES[r]}</i>`).join("")}</span>`;
-const rank = (n) => (n <= 3 ? `<span class="rk r${n}">${n}</span>` : `<span class="rk">${n}</span>`);
+// medals only once a round has been played: before that every team is level
+const rank = (n) => (n <= 3 && D?.gameweeks?.length ?`<span class="rk r${n}">${n}</span>` : `<span class="rk">${n}</span>`);
 const dateOnly = (iso) => new Intl.DateTimeFormat("da-DK", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Copenhagen" }).format(new Date(iso));
 const panel = (inner, cls = "") => `<div class="panel spot ${cls}">${inner}</div>`;
 
+// dev only (localhost): ?data=worst or ?data=preseason swaps the league data for the fixtures from
+// scripts/dev_fixtures.py (docs/data/_dev, git-ignored). Never active on GitHub Pages.
+const DEV = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+const DATASET = DEV ? new URLSearchParams(location.search).get("data") : null;
+const devPath = (path) => (DATASET && /^data\/(current\.json|gameweeks\/)/.test(path) ? path.replace(/^data\//, `data/_dev/${DATASET}/`) : path);
+
 async function getJSON(path) {
-  const r = await fetch(path, { cache: "no-cache" });
+  const r = await fetch(devPath(path), { cache: "no-cache" });
   if (!r.ok) throw new Error(`${path} svarede ${r.status}`);
   return r.json();
 }
@@ -93,12 +111,13 @@ function moveThumb(container, active) {
 // numbers count up from 0 the first time they scroll into view
 const COUNT_SEL = ".match .sc, td.pts, .rec .v, .award .v, .race .pts, details.lineup .s, .prize b";
 function countUp(el) {
-  const m = el.textContent.trim().match(/^([+−-]?)(\d+)(?:,(\d+))?([\s\S]*)$/);
+  // Danish numbers: "1.813" (thousands) and "49,0" (decimals)
+  const m = el.textContent.trim().match(/^([+−-]?)(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d+))?([\s\S]*)$/);
   if (!m) return;
   const [, sign, int, frac = "", rest] = m;
-  const target = Number(int + (frac ? "." + frac : ""));
+  const target = Number(int.replace(/\./g, "") + (frac ? "." + frac : ""));
   const dec = frac.length;
-  const fmt = (v) => sign + (dec ? num(v, dec) : String(Math.round(v))) + rest;
+  const fmt = (v) => sign + num(v, dec) + rest;
   const dur = 900, start = performance.now();
   el.textContent = fmt(0);
   const step = (t) => {
@@ -328,7 +347,7 @@ function startCountdown() {
 
 function matchCards(matches, { pending = false, style = "" } = {}) {
   const line = (le, mine, theirs, cls) => `<div class="line ${cls}">
-      <span class="side"><span class="nm">${esc(mgr(le))}</span><span class="tm">${esc(team(le))}</span></span>
+      <span class="side"><span class="nm">${esc(mgr(le))}</span><span class="tm" title="${esc(team(le))}">${esc(team(le))}</span></span>
       ${pending ? "" : `<span class="sc">${mine}</span>`}
     </div>`;
   return `<div class="matches" style="${style}">${matches.map((m, i) => {
@@ -423,6 +442,13 @@ async function viewStilling() {
         ${dl ? deadlinesHtml() : ""}
       </div>
       ${matchCards(snap.matches)}</section>`;
+  } else if (D.game.next_deadline) {
+    // before round 1: no result yet, but the deadlines matter most now
+    hero = `<section class="hero sec" id="runde" data-chip="Runde ${D.game.next}">
+      <div class="hero-top has-dl">
+        <div class="hero-title"><span class="badge"><span class="dot"></span>Ikke startet</span><h1>Runde ${D.game.next}</h1><p class="hero-sum">Ingen runder er spillet endnu. Rundens kampe står under tabellen.</p></div>
+        ${deadlinesHtml()}
+      </div></section>`;
   }
 
   const F = D.forecast;
@@ -470,7 +496,7 @@ async function viewStilling() {
       box.innerHTML = `<table data-keep="0,1,6,9"><thead><tr><th>#</th><th class="l">Hold</th><th>K</th><th>V</th><th>U</th><th>T</th><th>Scoret</th><th>Imod</th><th class="l">Form</th><th>Point</th></tr></thead><tbody>
         ${D.standings.map((s, i) => {
           const mv = s.last_rank && s.last_rank !== s.rank ? (s.last_rank > s.rank ? `<span class="mv delta-up" title="Op fra ${s.last_rank}.">▲</span>` : `<span class="mv delta-down" title="Ned fra ${s.last_rank}.">▼</span>`) : "";
-          return `<tr class="${i === half ? "cut" : ""}"><td class="rank">${rank(s.rank)}${mv}</td><td class="l"><span style="display:inline-flex;align-items:center">${who(s.le)}${trophy.has(s.le) ? '<span class="tag">Bundpokal</span>' : ""}</span></td><td>${s.w + s.d + s.l}</td><td>${s.w}</td><td>${s.d}</td><td>${s.l}</td><td>${s.pf}</td><td class="muted">${s.pa}</td><td class="l">${form(s.form)}</td><td class="pts">${s.pts}</td></tr>`;
+          return `<tr class="${i === half ? "cut" : ""}"><td class="rank">${rank(s.rank)}${mv}</td><td class="l"><span style="display:inline-flex;align-items:center">${who(s.le)}${trophy.has(s.le) ? '<span class="tag">Bundpokal</span>' : ""}</span></td><td>${s.w + s.d + s.l}</td><td>${s.w}</td><td>${s.d}</td><td>${s.l}</td><td>${num(s.pf, 0)}</td><td class="muted">${num(s.pa, 0)}</td><td class="l">${form(s.form)}</td><td class="pts">${s.pts}</td></tr>`;
         }).join("")}</tbody></table>`;
       legend.innerHTML = trophy.size ? `<span><span class="tag" style="margin:0">Bundpokal</span> låst i den nuværende bundpokal</span><span>Den lilla linje deler tabellen i top og bund.</span>` : "";
     } else if (tableMode === "points") {
@@ -480,7 +506,7 @@ async function viewStilling() {
         ${D.points_table.map((p, i) => {
           const diff = rankOf[p.le] - (i + 1);
           const d = diff > 0 ? `<span class="delta-down">${rankOf[p.le]}.</span>` : diff < 0 ? `<span class="delta-up">${rankOf[p.le]}.</span>` : `<span class="muted">${rankOf[p.le]}.</span>`;
-          return `<tr><td class="rank">${rank(i + 1)}</td><td class="l">${who(p.le)}</td><td>${num(p.avg)}</td><td>${p.best}</td><td class="muted">${p.worst}</td><td>${d}</td><td class="pts">${p.total}</td></tr>`;
+          return `<tr><td class="rank">${rank(i + 1)}</td><td class="l">${who(p.le)}</td><td>${num(p.avg)}</td><td>${p.best}</td><td class="muted">${p.worst}</td><td>${d}</td><td class="pts">${num(p.total, 0)}</td></tr>`;
         }).join("")}</tbody></table>`;
       legend.innerHTML = `<span><span class="delta-down">Rød plads:</span> holdet ligger lavere i H2H, end pointene fortjener.</span><span><span class="delta-up">Grøn:</span> højere.</span>`;
     } else if (tableMode === "injuries") {
@@ -498,7 +524,8 @@ async function viewStilling() {
       bindTips(box);
     } else {
       const gws = D.gameweeks.slice(-4).map((g) => g.gw);
-      lede.textContent = `Point i de seneste ${gws.length} runder (runde ${gws[0]}–${gws[gws.length - 1]}).`;
+      lede.textContent = !gws.length ? "Ingen runder er spillet endnu."
+        : gws.length === 1 ? `Point i runde ${gws[0]}.` : `Point i de seneste ${gws.length} runder (runde ${gws[0]}–${gws[gws.length - 1]}).`;
       const rows = [...D.points_table].sort((a, b) => b.recent - a.recent);
       box.innerHTML = `<table data-keep="0,1,-1"><thead><tr><th>#</th><th class="l">Hold</th>${gws.map((g) => `<th>R${g}</th>`).join("")}<th class="l">Resultater</th><th>Point</th></tr></thead><tbody>
         ${rows.map((p, i) => {
@@ -544,7 +571,7 @@ function cupName(e, stages) {
 
 function cupMatch(m, gws, stages) {
   const row = (e, side) => `<div class="cm-row${m.winner === side ? " won" : m.winner ? " lost" : ""}">
-      ${e.seed ? `<span class="cm-seed">${e.seed}</span>` : ""}<span class="cm-name">${cupName(e, stages)}</span><span class="cm-score">${e.score ?? "–"}</span></div>`;
+      ${e.seed ? `<span class="cm-seed">${e.seed}</span>` : ""}<span class="cm-name" title="${esc(plainText(cupName(e, stages)))}">${cupName(e, stages)}</span><span class="cm-score">${e.score ?? "–"}</span></div>`;
   const note = m.provisional ? `<div class="cm-note">Foreløbigt, beregnet fra FPL. Regnearket er ikke opdateret endnu.</div>`
     : m.tie ? `<div class="cm-note">Uafgjort: sudden death i de følgende runder.</div>` : "";
   return `<div class="panel cup-match">${row(m.a, "a")}${row(m.b, "b")}${note}</div>`;
@@ -588,7 +615,7 @@ function bestGwHtml(T) {
         ${S.map((r, i) => `<tr><td class="rank">${rank(i + 1)}</td><td class="l">${who(r.le)}</td><td class="muted">${r.best_gw ? `Runde ${r.best_gw}` : "–"}</td><td>${r.gw_wins}</td><td class="pts">${r.best}</td></tr>`).join("")}
       </tbody></table></div></div>
       <div class="panel"><div class="scroll"><table class="advt"><thead><tr><th>Runde</th><th class="l">Rundens højeste</th><th>Point</th></tr></thead><tbody>
-        ${B.by_gw.map((r) => `<tr><td class="rank">${r.gw}</td><td class="l">${r.winners.map((le) => esc(mgr(le))).join(" og ")}${r.double ? ' <span class="tag">Dobbeltrunde</span>' : ""}</td><td class="pts">${r.score}</td></tr>`).join("")}
+        ${B.by_gw.map((r) => `<tr><td class="rank">${r.gw}</td><td class="l">${names(r.winners)}${r.double ? ' <span class="tag">Dobbeltrunde</span>' : ""}</td><td class="pts">${r.score}</td></tr>`).join("")}
       </tbody></table></div></div>
     </div>
   </section>`;
@@ -624,11 +651,13 @@ function viewBundpokal() {
       <h2 style="margin-top:14px">Runde ${current.from}–${current.to}</h2>
       <p class="lede">${status}</p>
       <ol class="race">${current.standings.map((r, i) => {
-        const gap = i === 0 ? "" : ` (${lead.total - r.total} efter)`;
+        // level on points share the place (the prize is split)
+        const pos = 1 + current.standings.filter((x) => x.total > r.total).length;
+        const gap = lead.total === r.total ? "" : ` (${lead.total - r.total} efter)`;
         const rk = current.group_ranks?.[r.le];
         const tipTxt = `<b>${esc(mgr(r.le))}</b><br>${Object.entries(r.by_gw).map(([g, v]) => `Runde ${g}: ${v}`).join("<br>") || "Ingen runder spillet endnu"}${rk ? `<br>${rk}. plads ved låsning` : ""}`;
         const pw = D.forecast?.trophy?.block === current.id ? D.forecast.trophy.p_win[r.le] : null;
-        return `<li data-tip="${esc(tipTxt + (pw != null ? `<br>Chance for at vinde blokken: ${pc(pw)}` : ""))}"><span class="pos">${i + 1}</span>${who(r.le)}<span class="pts" aria-label="${r.total} point${gap}">${r.total}</span><span class="bar"><i style="width:${Math.max(2, (r.total / max) * 100)}%"></i></span>${pw != null ? `<span class="p-win">${pc(pw)} chance for at vinde</span>` : ""}</li>`;
+        return `<li class="${pos === 1 ? "top" : ""}" data-tip="${esc(tipTxt + (pw != null ? `<br>Chance for at vinde blokken: ${pc(pw)}` : ""))}"><span class="pos">${pos}</span>${who(r.le)}<span class="pts" aria-label="${r.total} point${gap}">${r.total}</span><span class="bar"><i style="width:${Math.max(2, (r.total / max) * 100)}%"></i></span>${pw != null ? `<span class="p-win">${pc(pw)} chance for at vinde</span>` : ""}</li>`;
       }).join("")}</ol>
     </div>`;
   }
@@ -712,6 +741,10 @@ function luckChart(rows) {
 }
 
 async function viewHeld() {
+  if (!D.gameweeks.length) {
+    app.innerHTML = `<h1>Held og uheld</h1><p class="lede">Ingen runder er færdigspillet endnu. Held og uheld regnes ud fra de spillede runder, så siden fyldes op efter runde 1.</p>`;
+    return;
+  }
   const rows = [...D.luck].sort((a, b) => b.luck - a.luck);
   const ids = D.standings.map((s) => s.le);
   const swap = D.schedule_swap;
@@ -839,7 +872,7 @@ async function viewRunder(gwArg) {
     <section class="sec">
       <div class="sec-head"><h2>Tabellen efter runde ${gw}</h2></div>
       <div class="panel"><div class="scroll"><table data-keep="0,1,5,6"><thead><tr><th>#</th><th class="l">Hold</th><th>V</th><th>U</th><th>T</th><th>Scoret</th><th>Point</th></tr></thead><tbody>
-      ${s.table_after.map((r, i) => `<tr class="${i === Math.floor(s.table_after.length / 2) ? "cut" : ""}"><td class="rank">${rank(r.rank)}</td><td class="l">${who(r.le)}</td><td>${r.w}</td><td>${r.d}</td><td>${r.l}</td><td>${r.pf}</td><td class="pts">${r.pts}</td></tr>`).join("")}
+      ${s.table_after.map((r, i) => `<tr class="${i === Math.floor(s.table_after.length / 2) ? "cut" : ""}"><td class="rank">${rank(r.rank)}</td><td class="l">${who(r.le)}</td><td>${r.w}</td><td>${r.d}</td><td>${r.l}</td><td>${num(r.pf, 0)}</td><td class="pts">${r.pts}</td></tr>`).join("")}
       </tbody></table></div></div>
     </section>`;
 }
@@ -857,7 +890,7 @@ function viewRekorder() {
     R.luckiest_win && rec(R.luckiest_win.value, "Heldigste sejr", m(R.luckiest_win)),
     R.unluckiest_loss && rec(R.unluckiest_loss.value, "Mest uheldige nederlag", m(R.unluckiest_loss)),
     R.bench_shame && rec(R.bench_shame.value, "Flest point på bænken", `${esc(mgr(R.bench_shame.le))} i runde ${R.bench_shame.gw}`),
-    D.most_moved?.[0] && rec(D.most_moved[0].moves, "Mest handlede spiller", `${esc(D.most_moved[0].name)} er hentet eller droppet ${D.most_moved[0].moves} gange`),
+    D.most_moved?.[0] && rec(D.most_moved[0].moves, "Mest handlede spiller", `${esc(D.most_moved[0].name)} er hentet eller droppet ${pl(D.most_moved[0].moves, "gang", "gange")}`),
   ].filter(Boolean).join("");
 
   // most moved players: every pickup and drop, and the chain of managers who had them
@@ -875,7 +908,7 @@ function viewRekorder() {
   const ids = D.standings.map((s) => s.le);
   const honourKeys = [["top_score", "Højeste"], ["low_score", "Træske"], ["luckiest_win", "Heldig sejr"], ["unluckiest_loss", "Uheldigt nederlag"], ["bench_shame", "Bænkeskam"], ["waiver_hero", "Waiver-helt"]];
   const honourRows = ids.map((le) => ({ le, v: honourKeys.map(([k]) => D.honours[le]?.[k] ?? 0), s: D.streaks[le] }));
-  const streak = (s) => s.current.n ? `${s.current.n} ${{ W: "sejre", D: "uafgjorte", L: "nederlag" }[s.current.kind]}` : "–";
+  const streak = (s) => s.current.n ? pl(s.current.n, ...{ W: ["sejr", "sejre"], D: ["uafgjort", "uafgjorte"], L: ["nederlag", "nederlag"] }[s.current.kind]) : "–";
   const h2h = D.h2h;
 
   app.innerHTML = `
@@ -893,13 +926,13 @@ function viewRekorder() {
       <section class="sec">
         <div class="sec-head"><div><h2>Bænkens skam</h2><p class="lede">Point, der blev på bænken hele sæsonen.</p></div></div>
         <div class="panel"><div class="scroll"><table><thead><tr><th class="l">Hold</th><th>Værste runde</th><th>I alt</th></tr></thead><tbody>
-        ${D.bench.map((b) => `<tr><td class="l">${who(b.le)}</td><td>${b.worst} <span class="muted small">(R${b.worst_gw})</span></td><td class="pts">${b.total}</td></tr>`).join("")}
+        ${D.bench.map((b) => `<tr><td class="l">${who(b.le)}</td><td>${b.worst}${b.worst_gw ? ` <span class="muted small">(R${b.worst_gw})</span>` : ""}</td><td class="pts">${num(b.total, 0)}</td></tr>`).join("")}
         </tbody></table></div></div>
       </section>
       <section class="sec">
         <div class="sec-head"><div><h2>Waiver-kongen</h2><p class="lede">Point fra spillere i startelleveren, som ikke blev draftet af holdet.</p></div></div>
         <div class="panel"><div class="scroll"><table data-keep="0,1,4"><thead><tr><th class="l">Hold</th><th>Claims</th><th>Frie</th><th>Andel</th><th>Point</th></tr></thead><tbody>
-        ${D.waivers.map((w) => `<tr><td class="l">${who(w.le)}</td><td data-tip="${w.claims_won} claims vundet, ${w.claims_lost} tabt">${w.claims_won}/${w.claims_won + w.claims_lost}</td><td>${w.free_agents}</td><td>${Math.round(w.share * 100)}%</td><td class="pts">${w.pts}</td></tr>`).join("")}
+        ${D.waivers.map((w) => `<tr><td class="l">${who(w.le)}</td><td data-tip="${w.claims_won} claims vundet, ${w.claims_lost} tabt">${w.claims_won}/${w.claims_won + w.claims_lost}</td><td>${w.free_agents}</td><td>${Math.round(w.share * 100)}%</td><td class="pts">${num(w.pts, 0)}</td></tr>`).join("")}
         </tbody></table></div></div>
         <p class="small muted">Claims: vundne af forsøgte. Frie: hentet som fri spiller uden claim.</p>
       </section>
@@ -927,7 +960,7 @@ function viewRekorder() {
         if (a === b) return `<td class="cell" style="color:var(--dim)">·</td>`;
         const r = h2h[a][b];
         if (!(r.w + r.d + r.l)) return `<td class="cell"></td>`;
-        const t = `<b>${esc(mgr(a))} mod ${esc(mgr(b))}</b><br>${r.w} sejre, ${r.d} uafgjort, ${r.l} nederlag<br>Point: ${r.pf}–${r.pa}`;
+        const t = `<b>${esc(mgr(a))} mod ${esc(mgr(b))}</b><br>${pl(r.w, "sejr", "sejre")}, ${pl(r.d, "uafgjort", "uafgjorte")}, ${r.l} nederlag<br>Point: ${r.pf}–${r.pa}`;
         return `<td class="cell" style="${divergeBg(r.w - r.l, 2)}" data-tip="${esc(t)}">${r.w}-${r.d}-${r.l}</td>`;
       }).join("")}</tr>`).join("")}</tbody></table></div></div>
     </section>`;
@@ -969,9 +1002,26 @@ async function route() {
 
 window.addEventListener("resize", () => moveThumb(nav, nav.querySelector('[aria-current="page"]')));
 
+// dev only: Demo / Worst case / Før sæsonen switch, fixed bottom-centre, kept in the URL
+if (DEV) {
+  const states = [[null, "Demo data"], ["worst", "Worst case"], ["preseason", "Før sæsonen"]];
+  const bar = document.createElement("div");
+  bar.setAttribute("style", `position:fixed;left:50%;bottom:${matchMedia("(max-width: 720px)").matches ? 96 : 12}px;transform:translateX(-50%);z-index:9999;display:flex;gap:2px;padding:3px;border-radius:999px;background:#d4d4d8;font:500 12px/1 system-ui,sans-serif;box-shadow:0 2px 8px rgba(0,0,0,.35)`);
+  bar.innerHTML = states.map(([k, l]) => `<button type="button" data-k="${k ?? ""}" style="all:unset;cursor:pointer;padding:7px 12px;border-radius:999px;color:#18181b;${(k ?? null) === DATASET ? "background:#fff" : ""}">${l}</button>`).join("");
+  bar.addEventListener("click", (e) => {
+    const k = e.target.closest("button")?.dataset.k;
+    if (k === undefined) return;
+    const u = new URL(location.href);
+    if (k) u.searchParams.set("data", k); else u.searchParams.delete("data");
+    location.href = u.toString();
+  });
+  document.body.append(bar);
+}
+
 (async function init() {
   try {
     D = await getJSON("data/current.json");
+    labelManagers();
   } catch (e) {
     app.innerHTML = `<p class="error">Ligadata kunne ikke hentes (${esc(e.message)}). Prøv at genindlæse siden.</p>`;
     return;
