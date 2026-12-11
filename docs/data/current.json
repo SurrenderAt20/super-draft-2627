@@ -62,7 +62,7 @@
   "current": 14,
   "current_finished": true,
   "next": 15,
-  "waivers_processed": false,
+  "waivers_processed": true,
   "next_trades": "2026-12-10T13:30:00Z",
   "next_waivers": "2026-12-11T13:30:00Z",
   "next_deadline": "2026-12-12T13:30:00Z",
@@ -545,249 +545,249 @@
    {
     "a": 1850,
     "b": 205703,
-    "ea": 43.4,
-    "eb": 42.3,
-    "pa": 0.514,
-    "pd": 0.023,
-    "pb": 0.462
+    "ea": 43.3,
+    "eb": 44.9,
+    "pa": 0.445,
+    "pd": 0.024,
+    "pb": 0.531
    },
    {
     "a": 239612,
     "b": 50414,
-    "ea": 37.9,
-    "eb": 39.3,
-    "pa": 0.454,
-    "pd": 0.024,
-    "pb": 0.522
+    "ea": 37.3,
+    "eb": 40.6,
+    "pa": 0.406,
+    "pd": 0.026,
+    "pb": 0.568
    },
    {
     "a": 243916,
     "b": 33708,
-    "ea": 36.4,
-    "eb": 38.9,
-    "pa": 0.424,
-    "pd": 0.025,
-    "pb": 0.551
+    "ea": 36.7,
+    "eb": 37.9,
+    "pa": 0.46,
+    "pd": 0.024,
+    "pb": 0.517
    },
    {
     "a": 263989,
     "b": 294024,
-    "ea": 42.9,
-    "eb": 37.1,
-    "pa": 0.633,
+    "ea": 42.8,
+    "eb": 38.4,
+    "pa": 0.601,
     "pd": 0.023,
-    "pb": 0.344
+    "pb": 0.376
    },
    {
     "a": 265639,
     "b": 274299,
-    "ea": 41.6,
-    "eb": 40.0,
-    "pa": 0.532,
+    "ea": 41.5,
+    "eb": 40.5,
+    "pa": 0.518,
     "pd": 0.024,
-    "pb": 0.444
+    "pb": 0.458
    }
   ],
   "next_gw": 15,
   "season": [
    {
     "le": 1850,
-    "exp_pts": 72.5,
-    "exp_rank": 2.04,
-    "p_first": 0.504,
-    "p_top3": 0.856,
-    "p_last": 0.0,
+    "exp_pts": 71.7,
+    "exp_rank": 2.16,
+    "p_first": 0.467,
+    "p_top3": 0.834,
+    "p_last": 0.001,
     "dist": [
-     0.504,
-     0.235,
-     0.117,
-     0.067,
-     0.041,
-     0.019,
-     0.01,
-     0.005,
-     0.001,
-     0.0
+     0.467,
+     0.241,
+     0.126,
+     0.074,
+     0.049,
+     0.022,
+     0.012,
+     0.006,
+     0.002,
+     0.001
     ]
    },
    {
     "le": 263989,
-    "exp_pts": 68.4,
-    "exp_rank": 2.78,
-    "p_first": 0.274,
-    "p_top3": 0.724,
+    "exp_pts": 68.6,
+    "exp_rank": 2.73,
+    "p_first": 0.297,
+    "p_top3": 0.73,
     "p_last": 0.001,
     "dist": [
-     0.274,
-     0.274,
-     0.176,
-     0.112,
-     0.073,
-     0.044,
-     0.027,
-     0.014,
-     0.005,
+     0.297,
+     0.265,
+     0.169,
+     0.109,
+     0.071,
+     0.045,
+     0.026,
+     0.011,
+     0.006,
      0.001
+    ]
+   },
+   {
+    "le": 205703,
+    "exp_pts": 59.8,
+    "exp_rank": 4.61,
+    "p_first": 0.064,
+    "p_top3": 0.354,
+    "p_last": 0.018,
+    "dist": [
+     0.064,
+     0.128,
+     0.161,
+     0.16,
+     0.148,
+     0.128,
+     0.094,
+     0.063,
+     0.036,
+     0.018
     ]
    },
    {
     "le": 239612,
     "exp_pts": 59.0,
     "exp_rank": 4.89,
-    "p_first": 0.058,
-    "p_top3": 0.31,
+    "p_first": 0.06,
+    "p_top3": 0.307,
     "p_last": 0.02,
     "dist": [
-     0.058,
-     0.107,
-     0.144,
-     0.153,
-     0.147,
-     0.132,
-     0.11,
-     0.083,
-     0.046,
+     0.06,
+     0.106,
+     0.14,
+     0.152,
+     0.15,
+     0.133,
+     0.115,
+     0.079,
+     0.045,
      0.02
     ]
    },
    {
-    "le": 33708,
-    "exp_pts": 58.8,
-    "exp_rank": 4.98,
-    "p_first": 0.049,
-    "p_top3": 0.295,
-    "p_last": 0.023,
-    "dist": [
-     0.049,
-     0.102,
-     0.143,
-     0.153,
-     0.149,
-     0.138,
-     0.11,
-     0.082,
-     0.051,
-     0.023
-    ]
-   },
-   {
     "le": 265639,
-    "exp_pts": 58.2,
-    "exp_rank": 5.07,
-    "p_first": 0.045,
-    "p_top3": 0.283,
-    "p_last": 0.022,
+    "exp_pts": 57.3,
+    "exp_rank": 5.31,
+    "p_first": 0.038,
+    "p_top3": 0.246,
+    "p_last": 0.029,
     "dist": [
-     0.045,
-     0.1,
-     0.139,
-     0.147,
-     0.147,
-     0.138,
-     0.118,
-     0.088,
-     0.056,
-     0.022
+     0.038,
+     0.085,
+     0.123,
+     0.141,
+     0.144,
+     0.145,
+     0.131,
+     0.099,
+     0.065,
+     0.029
     ]
    },
    {
-    "le": 205703,
-    "exp_pts": 57.3,
-    "exp_rank": 5.22,
+    "le": 33708,
+    "exp_pts": 57.5,
+    "exp_rank": 5.33,
     "p_first": 0.038,
-    "p_top3": 0.256,
+    "p_top3": 0.239,
     "p_last": 0.03,
     "dist": [
      0.038,
-     0.093,
-     0.125,
+     0.08,
+     0.121,
+     0.143,
      0.148,
-     0.149,
-     0.14,
-     0.127,
-     0.089,
-     0.06,
+     0.148,
+     0.131,
+     0.098,
+     0.063,
      0.03
     ]
    },
    {
     "le": 274299,
-    "exp_pts": 56.0,
-    "exp_rank": 5.68,
-    "p_first": 0.027,
-    "p_top3": 0.194,
-    "p_last": 0.039,
+    "exp_pts": 56.8,
+    "exp_rank": 5.5,
+    "p_first": 0.031,
+    "p_top3": 0.217,
+    "p_last": 0.032,
     "dist": [
-     0.027,
-     0.065,
-     0.102,
-     0.128,
+     0.031,
+     0.074,
+     0.111,
+     0.133,
+     0.146,
+     0.152,
      0.142,
-     0.154,
-     0.145,
-     0.115,
-     0.083,
-     0.039
+     0.104,
+     0.074,
+     0.032
     ]
    },
    {
     "le": 243916,
-    "exp_pts": 47.9,
-    "exp_rank": 7.68,
-    "p_first": 0.004,
-    "p_top3": 0.044,
-    "p_last": 0.197,
+    "exp_pts": 46.0,
+    "exp_rank": 8.09,
+    "p_first": 0.002,
+    "p_top3": 0.029,
+    "p_last": 0.269,
     "dist": [
-     0.004,
-     0.013,
-     0.028,
-     0.043,
-     0.064,
-     0.098,
-     0.136,
-     0.194,
-     0.223,
-     0.197
+     0.002,
+     0.008,
+     0.018,
+     0.029,
+     0.047,
+     0.079,
+     0.118,
+     0.185,
+     0.245,
+     0.269
     ]
    },
    {
     "le": 294024,
-    "exp_pts": 44.7,
-    "exp_rank": 8.18,
+    "exp_pts": 44.9,
+    "exp_rank": 8.15,
     "p_first": 0.001,
     "p_top3": 0.023,
-    "p_last": 0.296,
+    "p_last": 0.29,
     "dist": [
      0.001,
      0.006,
      0.015,
-     0.027,
-     0.049,
-     0.077,
-     0.118,
-     0.171,
-     0.238,
-     0.296
+     0.028,
+     0.051,
+     0.076,
+     0.119,
+     0.177,
+     0.235,
+     0.29
     ]
    },
    {
     "le": 50414,
-    "exp_pts": 43.3,
-    "exp_rank": 8.46,
+    "exp_pts": 44.5,
+    "exp_rank": 8.22,
     "p_first": 0.001,
-    "p_top3": 0.016,
-    "p_last": 0.37,
+    "p_top3": 0.021,
+    "p_last": 0.31,
     "dist": [
      0.001,
-     0.004,
-     0.012,
-     0.023,
-     0.038,
-     0.059,
-     0.099,
-     0.159,
-     0.236,
-     0.37
+     0.006,
+     0.015,
+     0.029,
+     0.046,
+     0.072,
+     0.112,
+     0.179,
+     0.23,
+     0.31
     ]
    }
   ],
@@ -796,11 +796,11 @@
    "from": 13,
    "to": 19,
    "p_win": {
-    "205703": 0.149,
-    "33708": 0.637,
-    "243916": 0.027,
-    "294024": 0.038,
-    "50414": 0.149
+    "205703": 0.242,
+    "33708": 0.475,
+    "243916": 0.025,
+    "294024": 0.052,
+    "50414": 0.206
    }
   },
   "calibration": {
@@ -869,7 +869,7 @@
       ],
       "now": {
        "status": "i",
-       "news": "Thigh injury - Expected back 20 Dec",
+       "news": "Thigh injury - Expected back 27 Dec",
        "chance": 0
       }
      },
@@ -929,8 +929,8 @@
       ],
       "now": {
        "status": "d",
-       "news": "Muscular injury - 50% chance of playing",
-       "chance": 50
+       "news": "Muscular injury - 75% chance of playing",
+       "chance": 75
       }
      },
      {
@@ -999,8 +999,8 @@
       "gws": [],
       "now": {
        "status": "d",
-       "news": "Knee injury - 75% chance of playing",
-       "chance": 75
+       "news": "Knee injury - 50% chance of playing",
+       "chance": 50
       }
      }
     ],
@@ -1100,12 +1100,7 @@
       "doubtful": 0,
       "gws": [
        14
-      ],
-      "now": {
-       "status": "s",
-       "news": "Suspended until 20 Dec",
-       "chance": 0
-      }
+      ]
      },
      {
       "id": 595,
@@ -1130,6 +1125,19 @@
       "out": 0,
       "doubtful": 1,
       "gws": []
+     },
+     {
+      "id": 542,
+      "name": "E.Le Fée",
+      "club": "SUN",
+      "out": 0,
+      "doubtful": 0,
+      "gws": [],
+      "now": {
+       "status": "i",
+       "news": "Knee injury - Unknown return date",
+       "chance": 0
+      }
      }
     ],
     "now_out": 3,
@@ -1328,14 +1336,14 @@
       "doubtful": 1,
       "gws": [],
       "now": {
-       "status": "d",
-       "news": "Knock - 75% chance of playing",
-       "chance": 75
+       "status": "i",
+       "news": "Thigh injury - Expected back 1 Jan",
+       "chance": 0
       }
      }
     ],
-    "now_out": 0,
-    "now_doubtful": 1
+    "now_out": 1,
+    "now_doubtful": 0
    },
    {
     "le": 243916,
@@ -1417,12 +1425,7 @@
       "doubtful": 0,
       "gws": [
        14
-      ],
-      "now": {
-       "status": "s",
-       "news": "Suspended until 19 Dec",
-       "chance": 0
-      }
+      ]
      },
      {
       "id": 125,
@@ -1465,7 +1468,7 @@
       "gws": []
      }
     ],
-    "now_out": 1,
+    "now_out": 0,
     "now_doubtful": 0
    },
    {
@@ -1608,7 +1611,12 @@
       "club": "NFO",
       "out": 0,
       "doubtful": 1,
-      "gws": []
+      "gws": [],
+      "now": {
+       "status": "d",
+       "news": "Illness - 75% chance of playing",
+       "chance": 75
+      }
      },
      {
       "id": 388,
@@ -1620,7 +1628,7 @@
      }
     ],
     "now_out": 1,
-    "now_doubtful": 0
+    "now_doubtful": 1
    },
    {
     "le": 205703,
@@ -1821,12 +1829,7 @@
       "doubtful": 0,
       "gws": [
        14
-      ],
-      "now": {
-       "status": "s",
-       "news": "Suspended until 19 Dec",
-       "chance": 0
-      }
+      ]
      },
      {
       "id": 31,
@@ -1845,7 +1848,7 @@
       "gws": []
      }
     ],
-    "now_out": 1,
+    "now_out": 0,
     "now_doubtful": 0
    },
    {
@@ -2448,10 +2451,10 @@
    "pos": "MID",
    "pts": 49,
    "ins": 5,
-   "outs": 4,
-   "moves": 9,
+   "outs": 5,
+   "moves": 10,
    "managers": 4,
-   "owner": 243916,
+   "owner": null,
    "history": [
     {
      "gw": 3,
@@ -2502,6 +2505,69 @@
      "type": "in",
      "le": 243916,
      "kind": "waiver"
+    },
+    {
+     "gw": 15,
+     "type": "out",
+     "le": 243916
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "name": "Boscagli",
+   "club": "BHA",
+   "pos": "DEF",
+   "pts": 51,
+   "ins": 4,
+   "outs": 4,
+   "moves": 8,
+   "managers": 4,
+   "owner": null,
+   "history": [
+    {
+     "gw": 4,
+     "type": "in",
+     "le": 1850,
+     "kind": "free"
+    },
+    {
+     "gw": 5,
+     "type": "out",
+     "le": 1850
+    },
+    {
+     "gw": 6,
+     "type": "in",
+     "le": 294024,
+     "kind": "waiver"
+    },
+    {
+     "gw": 9,
+     "type": "out",
+     "le": 294024
+    },
+    {
+     "gw": 10,
+     "type": "in",
+     "le": 50414,
+     "kind": "waiver"
+    },
+    {
+     "gw": 13,
+     "type": "out",
+     "le": 50414
+    },
+    {
+     "gw": 14,
+     "type": "in",
+     "le": 205703,
+     "kind": "waiver"
+    },
+    {
+     "gw": 15,
+     "type": "out",
+     "le": 205703
     }
    ]
   },
@@ -2748,54 +2814,64 @@
    ]
   },
   {
-   "id": 114,
-   "name": "Boscagli",
-   "club": "BHA",
+   "id": 471,
+   "name": "Milenković",
+   "club": "NFO",
    "pos": "DEF",
-   "pts": 51,
+   "pts": 16,
    "ins": 4,
-   "outs": 3,
-   "moves": 7,
-   "managers": 4,
-   "owner": 205703,
+   "outs": 4,
+   "moves": 8,
+   "managers": 2,
+   "owner": 265639,
    "history": [
     {
-     "gw": 4,
-     "type": "in",
-     "le": 1850,
-     "kind": "free"
+     "gw": 0,
+     "type": "draft",
+     "le": 205703
     },
     {
      "gw": 5,
      "type": "out",
-     "le": 1850
+     "le": 205703
     },
     {
      "gw": 6,
      "type": "in",
-     "le": 294024,
+     "le": 265639,
      "kind": "waiver"
     },
     {
      "gw": 9,
      "type": "out",
-     "le": 294024
+     "le": 265639
     },
     {
-     "gw": 10,
+     "gw": 11,
      "type": "in",
-     "le": 50414,
+     "le": 265639,
      "kind": "waiver"
     },
     {
-     "gw": 13,
+     "gw": 12,
      "type": "out",
-     "le": 50414
+     "le": 265639
+    },
+    {
+     "gw": 13,
+     "type": "in",
+     "le": 265639,
+     "kind": "waiver"
     },
     {
      "gw": 14,
+     "type": "out",
+     "le": 265639
+    },
+    {
+     "gw": 15,
      "type": "in",
-     "le": 205703,
+     "le": 265639,
      "kind": "waiver"
     }
    ]
@@ -2850,6 +2926,63 @@
      "type": "in",
      "le": 294024,
      "kind": "waiver"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "name": "Rayan",
+   "club": "BOU",
+   "pos": "MID",
+   "pts": 40,
+   "ins": 3,
+   "outs": 4,
+   "moves": 7,
+   "managers": 3,
+   "owner": null,
+   "history": [
+    {
+     "gw": 0,
+     "type": "draft",
+     "le": 265639
+    },
+    {
+     "gw": 6,
+     "type": "out",
+     "le": 265639
+    },
+    {
+     "gw": 7,
+     "type": "in",
+     "le": 205703,
+     "kind": "waiver"
+    },
+    {
+     "gw": 8,
+     "type": "out",
+     "le": 205703
+    },
+    {
+     "gw": 9,
+     "type": "in",
+     "le": 263989,
+     "kind": "waiver"
+    },
+    {
+     "gw": 12,
+     "type": "out",
+     "le": 263989
+    },
+    {
+     "gw": 14,
+     "type": "in",
+     "le": 205703,
+     "kind": "waiver"
+    },
+    {
+     "gw": 15,
+     "type": "out",
+     "le": 205703
     }
    ]
   },
@@ -2911,63 +3044,6 @@
    ]
   },
   {
-   "id": 471,
-   "name": "Milenković",
-   "club": "NFO",
-   "pos": "DEF",
-   "pts": 16,
-   "ins": 3,
-   "outs": 4,
-   "moves": 7,
-   "managers": 2,
-   "owner": null,
-   "history": [
-    {
-     "gw": 0,
-     "type": "draft",
-     "le": 205703
-    },
-    {
-     "gw": 5,
-     "type": "out",
-     "le": 205703
-    },
-    {
-     "gw": 6,
-     "type": "in",
-     "le": 265639,
-     "kind": "waiver"
-    },
-    {
-     "gw": 9,
-     "type": "out",
-     "le": 265639
-    },
-    {
-     "gw": 11,
-     "type": "in",
-     "le": 265639,
-     "kind": "waiver"
-    },
-    {
-     "gw": 12,
-     "type": "out",
-     "le": 265639
-    },
-    {
-     "gw": 13,
-     "type": "in",
-     "le": 265639,
-     "kind": "waiver"
-    },
-    {
-     "gw": 14,
-     "type": "out",
-     "le": 265639
-    }
-   ]
-  },
-  {
    "id": 503,
    "name": "Van de Ven",
    "club": "TOT",
@@ -3020,6 +3096,110 @@
    ]
   },
   {
+   "id": 469,
+   "name": "N.Williams",
+   "club": "NFO",
+   "pos": "DEF",
+   "pts": 44,
+   "ins": 3,
+   "outs": 3,
+   "moves": 6,
+   "managers": 3,
+   "owner": 205703,
+   "history": [
+    {
+     "gw": 0,
+     "type": "draft",
+     "le": 265639
+    },
+    {
+     "gw": 2,
+     "type": "out",
+     "le": 265639
+    },
+    {
+     "gw": 3,
+     "type": "in",
+     "le": 50414,
+     "kind": "waiver"
+    },
+    {
+     "gw": 7,
+     "type": "out",
+     "le": 50414
+    },
+    {
+     "gw": 9,
+     "type": "in",
+     "le": 265639,
+     "kind": "waiver"
+    },
+    {
+     "gw": 11,
+     "type": "out",
+     "le": 265639
+    },
+    {
+     "gw": 15,
+     "type": "in",
+     "le": 205703,
+     "kind": "waiver"
+    }
+   ]
+  },
+  {
+   "id": 512,
+   "name": "Kudus",
+   "club": "TOT",
+   "pos": "MID",
+   "pts": 44,
+   "ins": 3,
+   "outs": 3,
+   "moves": 6,
+   "managers": 3,
+   "owner": 243916,
+   "history": [
+    {
+     "gw": 0,
+     "type": "draft",
+     "le": 243916
+    },
+    {
+     "gw": 2,
+     "type": "out",
+     "le": 243916
+    },
+    {
+     "gw": 8,
+     "type": "in",
+     "le": 50414,
+     "kind": "free"
+    },
+    {
+     "gw": 12,
+     "type": "out",
+     "le": 50414
+    },
+    {
+     "gw": 13,
+     "type": "in",
+     "le": 265639,
+     "kind": "waiver"
+    },
+    {
+     "gw": 14,
+     "type": "out",
+     "le": 265639
+    },
+    {
+     "gw": 15,
+     "type": "in",
+     "le": 243916,
+     "kind": "waiver"
+    }
+   ]
+  },
+  {
    "id": 116,
    "name": "Dunk",
    "club": "BHA",
@@ -3063,58 +3243,6 @@
      "gw": 14,
      "type": "out",
      "le": 243916
-    }
-   ]
-  },
-  {
-   "id": 67,
-   "name": "Rayan",
-   "club": "BOU",
-   "pos": "MID",
-   "pts": 40,
-   "ins": 3,
-   "outs": 3,
-   "moves": 6,
-   "managers": 3,
-   "owner": 205703,
-   "history": [
-    {
-     "gw": 0,
-     "type": "draft",
-     "le": 265639
-    },
-    {
-     "gw": 6,
-     "type": "out",
-     "le": 265639
-    },
-    {
-     "gw": 7,
-     "type": "in",
-     "le": 205703,
-     "kind": "waiver"
-    },
-    {
-     "gw": 8,
-     "type": "out",
-     "le": 205703
-    },
-    {
-     "gw": 9,
-     "type": "in",
-     "le": 263989,
-     "kind": "waiver"
-    },
-    {
-     "gw": 12,
-     "type": "out",
-     "le": 263989
-    },
-    {
-     "gw": 14,
-     "type": "in",
-     "le": 205703,
-     "kind": "waiver"
     }
    ]
   },
@@ -3307,175 +3435,96 @@
    ]
   },
   {
-   "id": 264,
-   "name": "Bobb",
-   "club": "FUL",
+   "id": 338,
+   "name": "Ampadu",
+   "club": "LEE",
    "pos": "MID",
-   "pts": 41,
+   "pts": 50,
    "ins": 3,
    "outs": 3,
    "moves": 6,
-   "managers": 1,
+   "managers": 2,
+   "owner": null,
+   "history": [
+    {
+     "gw": 1,
+     "type": "in",
+     "le": 265639,
+     "kind": "free"
+    },
+    {
+     "gw": 3,
+     "type": "out",
+     "le": 265639
+    },
+    {
+     "gw": 5,
+     "type": "in",
+     "le": 50414,
+     "kind": "waiver"
+    },
+    {
+     "gw": 6,
+     "type": "out",
+     "le": 50414
+    },
+    {
+     "gw": 14,
+     "type": "in",
+     "le": 50414,
+     "kind": "free"
+    },
+    {
+     "gw": 15,
+     "type": "out",
+     "le": 50414
+    }
+   ]
+  },
+  {
+   "id": 233,
+   "name": "Mykolenko",
+   "club": "EVE",
+   "pos": "DEF",
+   "pts": 48,
+   "ins": 3,
+   "outs": 3,
+   "moves": 6,
+   "managers": 2,
    "owner": null,
    "history": [
     {
      "gw": 3,
      "type": "in",
-     "le": 263989,
+     "le": 50414,
      "kind": "waiver"
-    },
-    {
-     "gw": 4,
-     "type": "out",
-     "le": 263989
-    },
-    {
-     "gw": 6,
-     "type": "in",
-     "le": 263989,
-     "kind": "waiver"
-    },
-    {
-     "gw": 7,
-     "type": "out",
-     "le": 263989
     },
     {
      "gw": 8,
-     "type": "in",
-     "le": 263989,
-     "kind": "free"
-    },
-    {
-     "gw": 9,
      "type": "out",
-     "le": 263989
-    }
-   ]
-  },
-  {
-   "id": 183,
-   "name": "Rudoni",
-   "club": "COV",
-   "pos": "MID",
-   "pts": 69,
-   "ins": 3,
-   "outs": 2,
-   "moves": 5,
-   "managers": 3,
-   "owner": 263989,
-   "history": [
-    {
-     "gw": 8,
-     "type": "in",
-     "le": 265639,
-     "kind": "waiver"
-    },
-    {
-     "gw": 9,
-     "type": "out",
-     "le": 265639
+     "le": 50414
     },
     {
      "gw": 10,
      "type": "in",
-     "le": 1850,
+     "le": 294024,
      "kind": "waiver"
-    },
-    {
-     "gw": 11,
-     "type": "out",
-     "le": 1850
     },
     {
      "gw": 12,
-     "type": "in",
-     "le": 263989,
-     "kind": "waiver"
-    }
-   ]
-  },
-  {
-   "id": 129,
-   "name": "Ayari",
-   "club": "BHA",
-   "pos": "MID",
-   "pts": 55,
-   "ins": 3,
-   "outs": 2,
-   "moves": 5,
-   "managers": 3,
-   "owner": 265639,
-   "history": [
-    {
-     "gw": 6,
-     "type": "in",
-     "le": 50414,
-     "kind": "waiver"
-    },
-    {
-     "gw": 7,
      "type": "out",
-     "le": 50414
-    },
-    {
-     "gw": 9,
-     "type": "in",
-     "le": 243916,
-     "kind": "free"
+     "le": 294024
     },
     {
      "gw": 13,
-     "type": "out",
-     "le": 243916
-    },
-    {
-     "gw": 14,
-     "type": "in",
-     "le": 265639,
-     "kind": "waiver"
-    }
-   ]
-  },
-  {
-   "id": 336,
-   "name": "Okafor",
-   "club": "LEE",
-   "pos": "MID",
-   "pts": 49,
-   "ins": 3,
-   "outs": 2,
-   "moves": 5,
-   "managers": 3,
-   "owner": 294024,
-   "history": [
-    {
-     "gw": 5,
-     "type": "in",
-     "le": 239612,
-     "kind": "free"
-    },
-    {
-     "gw": 6,
-     "type": "out",
-     "le": 239612
-    },
-    {
-     "gw": 7,
      "type": "in",
      "le": 50414,
      "kind": "waiver"
     },
     {
-     "gw": 7,
+     "gw": 15,
      "type": "out",
      "le": 50414
-    },
-    {
-     "gw": 12,
-     "type": "in",
-     "le": 294024,
-     "kind": "waiver"
     }
    ]
   }
@@ -5641,30 +5690,30 @@
    "share": 0.563,
    "claims_won": 19,
    "claims_lost": 26,
-   "free_agents": 3
+   "free_agents": 4
   },
   {
    "le": 265639,
    "pts": 301,
    "share": 0.523,
-   "claims_won": 39,
-   "claims_lost": 44,
+   "claims_won": 43,
+   "claims_lost": 46,
    "free_agents": 17
   },
   {
    "le": 50414,
    "pts": 294,
    "share": 0.565,
-   "claims_won": 34,
-   "claims_lost": 39,
+   "claims_won": 36,
+   "claims_lost": 42,
    "free_agents": 17
   },
   {
    "le": 1850,
    "pts": 242,
    "share": 0.364,
-   "claims_won": 22,
-   "claims_lost": 42,
+   "claims_won": 23,
+   "claims_lost": 43,
    "free_agents": 10
   },
   {
@@ -5679,40 +5728,40 @@
    "le": 243916,
    "pts": 221,
    "share": 0.459,
-   "claims_won": 17,
-   "claims_lost": 18,
+   "claims_won": 19,
+   "claims_lost": 24,
    "free_agents": 9
   },
   {
    "le": 239612,
    "pts": 189,
    "share": 0.313,
-   "claims_won": 15,
-   "claims_lost": 22,
+   "claims_won": 17,
+   "claims_lost": 24,
    "free_agents": 15
   },
   {
    "le": 263989,
    "pts": 176,
    "share": 0.272,
-   "claims_won": 13,
-   "claims_lost": 11,
+   "claims_won": 15,
+   "claims_lost": 13,
    "free_agents": 6
   },
   {
    "le": 274299,
    "pts": 119,
    "share": 0.2,
-   "claims_won": 4,
-   "claims_lost": 6,
+   "claims_won": 5,
+   "claims_lost": 7,
    "free_agents": 6
   },
   {
    "le": 205703,
    "pts": 100,
    "share": 0.168,
-   "claims_won": 13,
-   "claims_lost": 30,
+   "claims_won": 15,
+   "claims_lost": 35,
    "free_agents": 2
   }
  ],
@@ -5940,5 +5989,5 @@
    "low_score": 2
   }
  },
- "updated": "2026-12-11T03:54+00:00"
+ "updated": "2026-12-11T21:28+00:00"
 }
