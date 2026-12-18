@@ -1161,6 +1161,112 @@
     "now_doubtful": 2
    },
    {
+    "le": 1850,
+    "out": 15,
+    "injured": 14,
+    "suspended": 1,
+    "doubtful": 6,
+    "players": [
+     {
+      "id": 380,
+      "name": "Ekitiké",
+      "club": "LIV",
+      "out": 9,
+      "doubtful": 0,
+      "gws": [
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15
+      ],
+      "now": {
+       "status": "i",
+       "news": "Achilles injury - Unknown return date",
+       "chance": 0
+      }
+     },
+     {
+      "id": 208,
+      "name": "Sarr",
+      "club": "CRY",
+      "out": 2,
+      "doubtful": 0,
+      "gws": [
+       1,
+       2
+      ]
+     },
+     {
+      "id": 368,
+      "name": "Szoboszlai",
+      "club": "LIV",
+      "out": 1,
+      "doubtful": 2,
+      "gws": [
+       7
+      ]
+     },
+     {
+      "id": 499,
+      "name": "Pedro Porro",
+      "club": "TOT",
+      "out": 1,
+      "doubtful": 1,
+      "gws": [
+       5
+      ]
+     },
+     {
+      "id": 119,
+      "name": "Costinha",
+      "club": "BHA",
+      "out": 1,
+      "doubtful": 0,
+      "gws": [
+       11
+      ]
+     },
+     {
+      "id": 37,
+      "name": "Lindelöf",
+      "club": "AVL",
+      "out": 1,
+      "doubtful": 0,
+      "gws": [
+       15
+      ]
+     },
+     {
+      "id": 346,
+      "name": "Calvert-Lewin",
+      "club": "LEE",
+      "out": 0,
+      "doubtful": 2,
+      "gws": [],
+      "now": {
+       "status": "d",
+       "news": "Knock - 75% chance of playing",
+       "chance": 75
+      }
+     },
+     {
+      "id": 16,
+      "name": "Madueke",
+      "club": "ARS",
+      "out": 0,
+      "doubtful": 1,
+      "gws": []
+     }
+    ],
+    "now_out": 1,
+    "now_doubtful": 1
+   },
+   {
     "le": 294024,
     "out": 14,
     "injured": 13,
@@ -1289,115 +1395,11 @@
     "now_doubtful": 1
    },
    {
-    "le": 1850,
-    "out": 14,
-    "injured": 13,
-    "suspended": 1,
-    "doubtful": 7,
-    "players": [
-     {
-      "id": 380,
-      "name": "Ekitiké",
-      "club": "LIV",
-      "out": 9,
-      "doubtful": 0,
-      "gws": [
-       7,
-       8,
-       9,
-       10,
-       11,
-       12,
-       13,
-       14,
-       15
-      ],
-      "now": {
-       "status": "i",
-       "news": "Achilles injury - Unknown return date",
-       "chance": 0
-      }
-     },
-     {
-      "id": 208,
-      "name": "Sarr",
-      "club": "CRY",
-      "out": 2,
-      "doubtful": 0,
-      "gws": [
-       1,
-       2
-      ]
-     },
-     {
-      "id": 368,
-      "name": "Szoboszlai",
-      "club": "LIV",
-      "out": 1,
-      "doubtful": 2,
-      "gws": [
-       7
-      ]
-     },
-     {
-      "id": 499,
-      "name": "Pedro Porro",
-      "club": "TOT",
-      "out": 1,
-      "doubtful": 1,
-      "gws": [
-       5
-      ]
-     },
-     {
-      "id": 119,
-      "name": "Costinha",
-      "club": "BHA",
-      "out": 1,
-      "doubtful": 0,
-      "gws": [
-       11
-      ]
-     },
-     {
-      "id": 346,
-      "name": "Calvert-Lewin",
-      "club": "LEE",
-      "out": 0,
-      "doubtful": 2,
-      "gws": [],
-      "now": {
-       "status": "d",
-       "news": "Knock - 75% chance of playing",
-       "chance": 75
-      }
-     },
-     {
-      "id": 16,
-      "name": "Madueke",
-      "club": "ARS",
-      "out": 0,
-      "doubtful": 1,
-      "gws": []
-     },
-     {
-      "id": 37,
-      "name": "Lindelöf",
-      "club": "AVL",
-      "out": 0,
-      "doubtful": 1,
-      "gws": []
-     }
-    ],
-    "now_out": 1,
-    "now_doubtful": 1
-   },
-   {
     "le": 50414,
     "out": 12,
     "injured": 2,
     "suspended": 10,
-    "doubtful": 15,
+    "doubtful": 14,
     "players": [
      {
       "id": 106,
@@ -1492,14 +1494,6 @@
       "gws": []
      },
      {
-      "id": 491,
-      "name": "Igor Jesus",
-      "club": "NFO",
-      "out": 0,
-      "doubtful": 3,
-      "gws": []
-     },
-     {
       "id": 233,
       "name": "Mykolenko",
       "club": "EVE",
@@ -1511,6 +1505,14 @@
       "id": 553,
       "name": "Isidor",
       "club": "SUN",
+      "out": 0,
+      "doubtful": 2,
+      "gws": []
+     },
+     {
+      "id": 491,
+      "name": "Igor Jesus",
+      "club": "NFO",
       "out": 0,
       "doubtful": 2,
       "gws": []
@@ -1815,7 +1817,7 @@
     "out": 9,
     "injured": 8,
     "suspended": 1,
-    "doubtful": 12,
+    "doubtful": 11,
     "players": [
      {
       "id": 554,
@@ -1927,14 +1929,6 @@
       "out": 0,
       "doubtful": 1,
       "gws": []
-     },
-     {
-      "id": 112,
-      "name": "Van Hecke",
-      "club": "TOT",
-      "out": 0,
-      "doubtful": 1,
-      "gws": []
      }
     ],
     "now_out": 0,
@@ -1945,7 +1939,7 @@
     "out": 7,
     "injured": 6,
     "suspended": 1,
-    "doubtful": 10,
+    "doubtful": 9,
     "players": [
      {
       "id": 582,
@@ -2048,14 +2042,6 @@
       "gws": []
      },
      {
-      "id": 87,
-      "name": "Ajer",
-      "club": "BRE",
-      "out": 0,
-      "doubtful": 1,
-      "gws": []
-     },
-     {
       "id": 331,
       "name": "Gudmundsson",
       "club": "LEE",
@@ -2143,19 +2129,11 @@
       }
      },
      {
-      "id": 455,
-      "name": "Tonali",
-      "club": "TOT",
-      "out": 0,
-      "doubtful": 1,
-      "gws": []
-     },
-     {
       "id": 328,
       "name": "Struijk",
       "club": "BHA",
       "out": 0,
-      "doubtful": 0,
+      "doubtful": 1,
       "gws": [],
       "now": {
        "status": "d",
@@ -6262,5 +6240,5 @@
    "low_score": 2
   }
  },
- "updated": "2026-12-18T19:17+00:00"
+ "updated": "2026-12-18T23:06+00:00"
 }
