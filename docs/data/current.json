@@ -993,7 +993,12 @@
        10,
        11,
        12
-      ]
+      ],
+      "now": {
+       "status": "d",
+       "news": "Hamstring injury - 75% chance of playing",
+       "chance": 75
+      }
      },
      {
       "id": 198,
@@ -1067,7 +1072,7 @@
      }
     ],
     "now_out": 1,
-    "now_doubtful": 2
+    "now_doubtful": 3
    },
    {
     "le": 239612,
@@ -2178,12 +2183,7 @@
       "club": "BHA",
       "out": 0,
       "doubtful": 1,
-      "gws": [],
-      "now": {
-       "status": "d",
-       "news": "Unspecified injury - 75% chance of playing",
-       "chance": 75
-      }
+      "gws": []
      },
      {
       "id": 580,
@@ -2200,7 +2200,7 @@
      }
     ],
     "now_out": 1,
-    "now_doubtful": 2
+    "now_doubtful": 1
    }
   ]
  },
@@ -6297,5 +6297,5 @@
    "low_score": 2
   }
  },
- "updated": "2026-12-20T07:07+00:00"
+ "updated": "2026-12-20T13:48+00:00"
 }
