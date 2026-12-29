@@ -886,7 +886,7 @@
     "out": 38,
     "injured": 35,
     "suspended": 3,
-    "doubtful": 13,
+    "doubtful": 14,
     "players": [
      {
       "id": 12,
@@ -1056,7 +1056,7 @@
       "name": "Muñoz",
       "club": "NFO",
       "out": 0,
-      "doubtful": 0,
+      "doubtful": 1,
       "gws": [],
       "now": {
        "status": "d",
@@ -6569,5 +6569,5 @@
    "low_score": 2
   }
  },
- "updated": "2026-12-28T23:00+00:00"
+ "updated": "2026-12-29T04:59+00:00"
 }
